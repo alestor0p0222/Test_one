@@ -4,69 +4,218 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>یک قدم جلوتر</title>
+
+<title>تولدت مبارک پارمیس 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Vazirmatn:wght@300;400;500;700&family=Lalezar&display=swap" rel="stylesheet">
+
 <style>
-* { box-sizing: border-box; }
-body {
+* {
   margin: 0;
-  background: #f7f8fa;
-  color: #20242c;
-  font-family: Tahoma, sans-serif;
-  text-align: center;
+  padding: 0;
+  box-sizing: border-box;
 }
-header { padding: 55px 15px 25px; }
-h1 { font-size: 32px; }
-p { line-height: 2; color: #666; }
-main {
-  max-width: 500px;
-  margin: 25px auto;
-  padding: 25px;
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ffd1e4,#f8b4d9,#e9c5ff);
+  font-family: 'Vazirmatn',sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 12px;
+  overflow-x: hidden;
 }
+
 .card {
-  background: white;
-  border-radius: 18px;
-  padding: 25px;
-  box-shadow: 0 5px 25px #0000000a;
+  width: 100%;
+  max-width: 470px;
+  background: rgba(255,255,255,.85);
+  border: 2px solid white;
+  border-radius: 30px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 15px 50px #c34c8950;
+  position: relative;
+  z-index: 2;
+  animation: appear 1.2s ease;
 }
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(40px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.bigheart {
+  font-size: 65px;
+  animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+  50% {transform:scale(1.2);}
+}
+
+.english {
+  font-family: 'Great Vibes',cursive;
+  color: #e83e83;
+  font-size: 62px;
+  text-shadow: 2px 3px 8px #ff9fca;
+  margin: 10px 0;
+}
+
+h2 {
+  font-family: 'Lalezar',cursive;
+  color: #c52e75;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.intro {
+  font-family: 'Vazirmatn',sans-serif;
+  color: #a64c78;
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+.poem {
+  font-family: 'Lalezar',cursive;
+  background: linear-gradient(135deg,#fff0f6,#ffe1f0);
+  border-radius: 22px;
+  padding: 22px 10px;
+  color: #a52c67;
+  font-size: 17px;
+  line-height: 2.5;
+  margin: 20px 0;
+}
+
 button {
-  background: #20242c;
+  background: linear-gradient(45deg,#ff4f91,#d66be9);
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
   color: white;
-  border: 0;
-  border-radius: 10px;
-  padding: 14px 25px;
+  font-family: 'Vazirmatn',sans-serif;
   font-size: 16px;
+  font-weight: bold;
   cursor: pointer;
+  box-shadow: 0 6px 20px #e879c080;
+  transition: .3s;
 }
-#challenge { margin: 20px 0; font-size: 19px; }
-footer { padding: 30px; color: #888; }
+
+button:hover {
+  transform: scale(1.06);
+}
+
+#surprise {
+  display: none;
+  font-family: 'Lalezar',cursive;
+  color: #c52e75;
+  background: #fff0f7;
+  border-radius: 20px;
+  padding: 18px;
+  margin-top: 20px;
+  line-height: 2.5;
+  font-size: 17px;
+  animation: appear .7s;
+}
+
+.footer {
+  margin-top: 25px;
+  color: #c45c8d;
+  font-size: 12px;
+}
+
+.floating {
+  position: fixed;
+  bottom: -50px;
+  pointer-events: none;
+  z-index: 1;
+  animation: floatup 7s linear forwards;
+}
+
+@keyframes floatup {
+  0% {transform:translateY(0) rotate(0);opacity:0;}
+  15% {opacity:1;}
+  100% {transform:translateY(-110vh) rotate(360deg);opacity:0;}
+}
 </style>
 </head>
+
 <body>
-<header>
-  <h1>یک قدم جلوتر ✨</h1>
-  <p>هر روز یک چیز جدید یاد بگیر!</p>
-</header>
-<main>
-  <div class="card">
-    <h2>چالش امروز 🧠</h2>
-    <div id="challenge">برای دریافت چالش آماده‌ای؟</div>
-    <button onclick="newChallenge()">چالش جدید</button>
+
+<div class="card">
+
+  <div class="bigheart">💗</div>
+
+  <div class="english">Happy Birthday</div>
+
+  <h2>پارمیس جان 🎀</h2>
+
+  <p class="intro">
+    امروز یه روز خاصه؛ روزی که دنیا قشنگ‌تر شد! 🌸
+  </p>
+
+  <div class="poem">
+
+    امشب شبِ لبخند و شکوفایی توست<br>
+    آغاز قشنگِ فصل زیبایی توست 🌷<br><br>
+
+    ستاره‌ها امشب به نامت می‌درخشند<br>
+    گل‌های دنیا با لبخندت می‌خندند ✨<br><br>
+
+    آرزوهایت همه رنگ حقیقت بگیرند<br>
+    لحظه‌هایت بوی عشق و شادی بگیرند 💕<br><br>
+
+    بخند که دنیا با خنده‌ات زیباتر است<br>
+    امروز روز توست، این دنیا به کام توست! ❤️<br><br>
+
+    🎂 تولدت مبارک پارمیس! 🎂
+
   </div>
-</main>
-<footer>ساخته شده برای ذهن‌های کنجکاو 🌱</footer>
+
+  <button onclick="showSurprise()">
+    باز کردن سورپرایز 💌
+  </button>
+
+  <div id="surprise">
+    پارمیس جان! 💗<br>
+    امیدوارم تمام روزهای سال جدید زندگیت<br>
+    پر از اتفاق‌های قشنگ، موفقیت و خنده باشه.<br>
+    همیشه بدرخشی و به آرزوهات برسی! 🌸<br><br>
+    Happy Birthday! 🎂💕
+  </div>
+
+  <div class="footer">
+    Made with ♡ for Parmis
+  </div>
+
+</div>
+
 <script>
-const challenges = [
-"چرا آسمان آبی است؟",
-"سه کاربرد هوش مصنوعی را نام ببر.",
-"یک حقیقت جالب درباره فضا پیدا کن.",
-"چرا یخ روی آب شناور می‌ماند؟",
-"یک کلمه انگلیسی جدید یاد بگیر.",
-"اگر می‌توانستی یک اختراع کنی، چه می‌ساختی؟"
-];
-function newChallenge() {
- const i = Math.floor(Math.random() * challenges.length);
- document.getElementById("challenge").textContent = challenges[i];
+function showSurprise() {
+  document.getElementById("surprise").style.display = "block";
 }
+
+const symbols = ["💗","💕","💖","🌸","🎀","✨","💘"];
+
+function createHeart() {
+  const item = document.createElement("div");
+
+  item.className = "floating";
+  item.textContent =
+    symbols[Math.floor(Math.random() * symbols.length)];
+
+  item.style.left = Math.random() * 100 + "vw";
+  item.style.fontSize = (18 + Math.random() * 22) + "px";
+  item.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(item);
+
+  setTimeout(() => item.remove(), 10000);
+}
+
+setInterval(createHeart, 450);
 </script>
+
 </body>
 </html>
